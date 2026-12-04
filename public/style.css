@@ -107,6 +107,6 @@ footer a:hover, .sup a:hover, .hero a:hover { text-decoration-color: var(--accen
   .hero img { width: 88px; height: 88px; }
 }
 @media print {
-  .top, .skip, footer small { display: none; }
-  section { break-inside: avoid; }
+  .top, .skip, footer { display: none; }
+  li, .cols > div { break-inside: avoid; }
 }
