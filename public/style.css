@@ -55,7 +55,7 @@ h2, .err > span { font-family: var(--display); font-weight: 500; font-size: .75r
 
 .cols { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.75rem; margin-top: 2rem; }
 .cols div { border-top: 2px solid var(--accent); padding-top: .9rem; font-size: .95rem; line-height: 1.5; }
-.cols h3 { font-family: var(--display); font-weight: 700; font-size: .95rem; line-height: 1.25; margin: 0 0 .45rem; text-wrap: balance; }
+.cols :is(h2, h3) { font-family: var(--display); font-weight: 700; font-size: .95rem; line-height: 1.25; margin: 0 0 .45rem; text-wrap: balance; letter-spacing: normal; text-transform: none; color: inherit; }
 .sup { margin-top: 2rem; color: var(--muted); font-size: .95rem; }
 
 ul { list-style: none; margin: 0; padding: 0; }
