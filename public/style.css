@@ -53,8 +53,7 @@ b, strong { font-weight: 600; }
 
 .hero {
   display: flex; gap: 1.75rem; align-items: center; padding: 2.5rem 0 3.5rem;
-  picture { flex: none; }
-  img { width: 112px; height: 112px; border-radius: 50%; display: block; }
+  img { flex: none; width: 112px; height: 112px; border-radius: 50%; display: block; }
   p { color: var(--muted); line-height: 1.45; }
   strong { display: block; color: var(--fg); }
   @media (width <= 720px) {
