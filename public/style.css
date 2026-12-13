@@ -102,7 +102,8 @@ ul { list-style: none; margin: 0; padding: 0; }
 }
 
 .links {
-  border-top: 1px solid var(--rule);
+  margin-block: -.8rem;
+  li:last-child a { border-bottom: 0; }
   a {
     display: grid; grid-template-columns: 1.25rem 10rem 1fr auto; align-items: center; gap: .75rem; padding: .8rem 0; border-bottom: 1px solid var(--rule); text-decoration: none;
     &:hover {
